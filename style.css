@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+.navbar{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 100px;
+}
+
+.menu_list{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.list_item > a{
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+}
+
+.list_item > a:focus{
+    color: blue;
+}
+
+.website_titel{
+    display: flex;
+    justify-content: center;
+    margin-top: 114px;
+}
+
+.website_titel > h1 {
+    text-align: center;
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 88px;
+    width: 743px;
+}
+
+.card{
+    width: 393px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card_title{
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-top: 30px;
+}
+
+.card_desicription{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: grey;
+    margin-top: 10px;
+    width: 393px;
+    height: 92px;
+}
+
+.card_wrapper{
+    padding: 0 100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 60px;
+    margin-top: 114px;
+    margin-bottom: 102px;
+}
